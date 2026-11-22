@@ -72,3 +72,9 @@ custom_fields:
 ## Credits
 
 Weather data provided by [IPMA open data](https://api.ipma.pt/).
+
+## Support
+
+If you find this useful, you can support my work on Liberapay:
+
+<a href="https://liberapay.com/dfloureiro/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>

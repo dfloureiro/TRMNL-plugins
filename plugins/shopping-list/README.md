@@ -111,3 +111,9 @@ trmnlp serve        # terminal 1: local preview at http://127.0.0.1:4567
 ```
 
 Open the printed address on a phone on the same Wi-Fi and paste the printed `…/hook` URL. `serve-app` forwards each update to `trmnlp serve`'s `/webhook`, so the preview shows what the screen would show. Over plain `http` the browser doesn't let the **Paste** buttons read the clipboard, so they open the check screen and tell you to touch and hold the box and paste instead.
+
+## Support
+
+If you find this useful, you can support my work on Liberapay:
+
+<a href="https://liberapay.com/dfloureiro/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>

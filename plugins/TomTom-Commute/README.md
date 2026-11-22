@@ -74,3 +74,9 @@ custom_fields:
 ## Credits
 
 Routing and traffic data provided by [TomTom Routing API](https://developer.tomtom.com/).
+
+## Support
+
+If you find this useful, you can support my work on Liberapay:
+
+<a href="https://liberapay.com/dfloureiro/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>

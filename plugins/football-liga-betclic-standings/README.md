@@ -47,3 +47,9 @@ Install trmnlp from https://github.com/usetrmnl/trmnlp, then run trmnlp serve in
 Generated files are written below .preview/ and are ignored by Git. The preview data is synthetic and never contains an API token. The helper sets the favourite through the copied .trmnlp.yml custom fields, because trmnlp (like TRMNL) replaces any trmnl key in the data with the plugin form values.
 
 The football data and club crests are provided by football-data.org and their respective rights holders. The Liga Portugal emblem is served by football-data.org. This plugin is not affiliated with Liga Portugal or Betclic.
+
+## Support
+
+If you find this useful, you can support my work on Liberapay:
+
+<a href="https://liberapay.com/dfloureiro/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>

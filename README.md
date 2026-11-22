@@ -43,3 +43,9 @@ This starts a local preview server that reloads on file changes. Use `trmnlp pus
 ## License
 
 Licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE.md](LICENSE.md).
+
+## Support
+
+If you find this useful, you can support my work on Liberapay:
+
+<a href="https://liberapay.com/dfloureiro/donate"><img alt="Donate using Liberapay" src="https://liberapay.com/assets/widgets/donate.svg"></a>
