@@ -6,7 +6,7 @@ static_data: ''
 polling_verb: get
 framework_version: 3.3.1
 serverless_language: node
-refresh_interval_floor:
+refresh_interval_floor: ''
 polling_url: https://api.ipma.pt/public-data/forecast/aggregate/{{ global_id_local }}.json
 polling_headers: ''
 polling_body: ''
