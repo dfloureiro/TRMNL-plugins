@@ -17,11 +17,11 @@ custom_fields:
 - keyname: global_id_local
   field_type: string
   name: IPMA Location ID
-  description: Numeric ID of the IPMA forecast location
-  description-pt: ID numérico da localidade no IPMA
+  description: Numeric ID of your town or beach. <a href="https://dfloureiro.github.io/TRMNL-plugins/ipma-weather/">Search for yours and copy its ID</a>
+  description-pt: ID numérico da sua localidade ou praia. <a href="https://dfloureiro.github.io/TRMNL-plugins/ipma-weather/">Procure a sua e copie o ID</a>
   placeholder: '1110600'
   default: '1110600'
-  help_text: 'Lisbon 1110600 · Porto 1131200 · Faro 1080500 · Coimbra 1060300 · Braga 1030300 · Aveiro 1010500 · Setubal 1151200 · Funchal 2310300. Over 400 towns and beaches: <a href="https://dfloureiro.github.io/TRMNL-plugins/ipma-weather/">search for yours and copy its ID</a>'
+  help_text: 'Lisbon 1110600 · Porto 1131200 · Faro 1080500 · Coimbra 1060300 · Braga 1030300 · Aveiro 1010500 · Setubal 1151200 · Funchal 2310300.'
 - keyname: location_name
   field_type: string
   optional: true
