@@ -1,3 +1,4 @@
+{% if plugin_ok %}
 <div class="layout layout--row portrait:layout--col gap--auto">
   <div class="flex flex--row flex--center gap--small">
     <img
@@ -26,5 +27,8 @@
     {% endfor %}
   </div>
 </div>
+{% else %}
+  {% render "error_panel", message: forecast_error %}
+{% endif %}
 
 {% render "title_bar", display_name: display_name %}

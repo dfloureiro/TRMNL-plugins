@@ -15,6 +15,14 @@
 
 {% assign today = data[0] %}
 
+{% if error_message != blank %}
+  {% assign forecast_error = error_message %}
+{% elsif lang == "pt" %}
+  {% assign forecast_error = "Previsão do IPMA indisponível." %}
+{% else %}
+  {% assign forecast_error = "IPMA forecast unavailable." %}
+{% endif %}
+
 {% if trmnl.plugin_settings.custom_fields_values.location_name != blank %}
   {% assign display_name = trmnl.plugin_settings.custom_fields_values.location_name %}
 {% elsif location_name != blank %}
@@ -223,6 +231,13 @@
       {% if rain_label != blank %}{{ rain_label }} {% endif %}{{ day.precipitaProb | round }}%
     </span>
   </div>
+{% endtemplate %}
+
+{% template error_panel %}
+<div class="layout layout--col flex flex--center gap--small">
+  <img class="image image--adaptive image-dither h--16 w--16 lg:h--24 lg:w--24" src="https://trmnl.com/images/plugins/weather/wi-na.svg" alt="">
+  <span class="label label--base text--center">{{ message | escape }}</span>
+</div>
 {% endtemplate %}
 
 {% template title_bar %}

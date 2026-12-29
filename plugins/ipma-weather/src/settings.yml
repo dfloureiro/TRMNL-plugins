@@ -5,8 +5,8 @@ dark_mode: 'no'
 static_data: ''
 polling_verb: get
 framework_version: 3.3.1
-serverless_language: ''
-polling_url: https://api.ipma.pt/open-data/forecast/meteorology/cities/daily/{{ global_id_local }}.json
+serverless_language: node
+polling_url: https://api.ipma.pt/public-data/forecast/aggregate/{{ global_id_local }}.json
 polling_headers: ''
 polling_body: ''
 id: 477615
@@ -34,11 +34,11 @@ custom_fields:
 - keyname: global_id_local
   field_type: string
   name: IPMA Location ID
-  description: Numeric ID of the IPMA forecast station
-  description-pt: ID numérico da estação IPMA
+  description: Numeric ID of the IPMA forecast location
+  description-pt: ID numérico da localidade no IPMA
   placeholder: '1110600'
   default: '1110600'
-  help_text: 'Lisbon 1110600 · Porto 1131200 · Faro 1080500 · Coimbra 1060300 · Braga 1030300 · Aveiro 1010500 · Setubal 1151200 · Funchal 2310300. Full list: <a href="https://api.ipma.pt/open-data/distrits-islands.json">IPMA locations JSON</a>'
+  help_text: 'Lisbon 1110600 · Porto 1131200 · Faro 1080500 · Coimbra 1060300 · Braga 1030300 · Aveiro 1010500 · Setubal 1151200 · Funchal 2310300. Over 400 towns and beaches: find yours in the <a href="https://api.ipma.pt/public-data/forecast/locations.json">IPMA locations JSON</a> and copy its globalIdLocal'
 - keyname: location_name
   field_type: string
   optional: true
@@ -46,7 +46,7 @@ custom_fields:
   description: Optional name shown on screen
   description-pt: Nome opcional mostrado no ecrã
   placeholder: Lisbon
-  help_text: e.g. a custom label while using an IPMA station ID for forecast data
+  help_text: e.g. the name of your town or beach
 - keyname: language
   field_type: select
   name: Language
@@ -60,7 +60,7 @@ custom_fields:
   name: About this plugin
   field_type: author_bio
   category: nature,environment
-  description: Daily weather for Portugal via <a href="https://api.ipma.pt/">IPMA open data</a>, by Diogo Loureiro. Set an IPMA Location ID, language, and optionally a display name. Not every municipality has its own station — pick the nearest city (e.g. Lisbon for Loures). Questions or issues? Open a GitHub issue or email me.
+  description: Daily weather for Portugal via <a href="https://api.ipma.pt/">IPMA open data</a>, by Diogo Loureiro. Set an IPMA Location ID, language, and optionally a display name. Covers most municipalities and many beaches. Questions or issues? Open a GitHub issue or email me.
   github_url: https://github.com/dfloureiro/TRMNL-plugins/tree/main/plugins/ipma-weather
   learn_more_url: https://api.ipma.pt/
   email_address: dfl.accounts+trmnl@mailbox.org

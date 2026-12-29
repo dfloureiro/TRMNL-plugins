@@ -1,6 +1,6 @@
 # IPMA Weather
 
-A TRMNL plugin that shows the daily weather forecast for a location in Portugal, using the free open data API from [IPMA](https://api.ipma.pt/) (Instituto Português do Mar e da Atmosfera — the Portuguese national weather service).
+A TRMNL plugin that shows the daily weather forecast for any of the 400+ towns and beaches in Portugal covered by [IPMA](https://api.ipma.pt/) (Instituto Português do Mar e da Atmosfera — the Portuguese national weather service).
 
 ## What it shows
 
@@ -24,9 +24,11 @@ Labels, weekday names and weather descriptions are available in **English** and 
 
 | Field | Required | Description |
 | --- | --- | --- |
-| IPMA Location ID | Yes | Numeric ID (`globalIdLocal`) of the IPMA forecast location. Default: `1110600` (Lisbon). |
+| IPMA Location ID | Yes | Numeric ID (`globalIdLocal`) of the IPMA forecast location. Default: `1110600` (Lisbon). See [Finding your location](#finding-your-location). |
 | Display name | No | Custom name shown on screen. Defaults to `IPMA`. |
 | Language | Yes | `en` for English or `pt` for Portuguese. Default: `en`. |
+
+### Finding your location
 
 Some common location IDs:
 
@@ -40,18 +42,23 @@ Some common location IDs:
 | Aveiro | `1010500` |
 | Setúbal | `1151200` |
 | Funchal | `2310300` |
+| Praia do Meco | `1151122` |
 
-The full list of locations is available at [api.ipma.pt/open-data/distrits-islands.json](https://api.ipma.pt/open-data/distrits-islands.json).
+For anywhere else, open [IPMA's list of locations](https://api.ipma.pt/public-data/forecast/locations.json), search for the name (`local`) and copy the `globalIdLocal` next to it. It has most municipalities and many beaches. Accented letters may appear as codes such as `\u00c1`, so if a name doesn't come up, search for a part of it without accents.
 
 ## How it works
 
 The plugin uses TRMNL's **polling** strategy and refreshes every 15 minutes, fetching:
 
 ```
-https://api.ipma.pt/open-data/forecast/meteorology/cities/daily/{IPMA Location ID}.json
+https://api.ipma.pt/public-data/forecast/aggregate/{IPMA Location ID}.json
 ```
 
-IPMA weather type codes (`idWeatherType`) are mapped to TRMNL's built-in weather icons, and wind speed classes (`classWindSpeed`) to text labels.
+The response mixes hourly, 3-hourly and daily forecasts. [`src/transform.js`](src/transform.js) keeps the daily ones, from today onwards. IPMA weather type codes are then mapped to TRMNL's built-in weather icons, and wind speed classes to text labels.
+
+If IPMA has no forecast for the location ID, the screen shows a message asking you to check it.
+
+This is the endpoint behind IPMA's own website. It isn't part of the documented [open data API](https://api.ipma.pt/), which only covers 35 locations, so it could change without notice.
 
 ## Local preview
 
@@ -71,7 +78,7 @@ custom_fields:
 
 ## Credits
 
-Weather data provided by [IPMA open data](https://api.ipma.pt/).
+Weather data provided by [IPMA](https://www.ipma.pt/).
 
 ## Support
 
