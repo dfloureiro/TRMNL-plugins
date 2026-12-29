@@ -44,7 +44,9 @@ Some common location IDs:
 | Funchal | `2310300` |
 | Praia do Meco | `1151122` |
 
-For anywhere else, open [IPMA's list of locations](https://api.ipma.pt/public-data/forecast/locations.json), search for the name (`local`) and copy the `globalIdLocal` next to it. It has most municipalities and many beaches. Accented letters may appear as codes such as `\u00c1`, so if a name doesn't come up, search for a part of it without accents.
+For anywhere else, use the **[location finder](https://dfloureiro.github.io/TRMNL-plugins/ipma-weather/)**: search for your town or beach, tap its ID to copy it, and paste it into the plugin's settings. It has over 400 places, including most municipalities and many beaches, and is available in English and Portuguese (it follows your browser's language).
+
+The finder searches [IPMA's list of locations](https://api.ipma.pt/public-data/forecast/locations.json) in your browser. What you type isn't sent anywhere.
 
 ## How it works
 
@@ -75,6 +77,14 @@ custom_fields:
   location_name: Porto
   language: pt
 ```
+
+The location finder is a single HTML file in [`app/`](app). To try it locally:
+
+```bash
+python3 -m http.server 8080 --directory app
+```
+
+`.github/workflows/pages.yml` publishes it to GitHub Pages on every push to `main` that changes it.
 
 ## Credits
 
