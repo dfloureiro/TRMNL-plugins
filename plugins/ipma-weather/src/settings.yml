@@ -21,7 +21,7 @@ custom_fields:
   description-pt: ID numérico da localidade no IPMA
   placeholder: '1110600'
   default: '1110600'
-  help_text: 'Lisbon 1110600 · Porto 1131200 · Faro 1080500 · Coimbra 1060300 · Braga 1030300 · Aveiro 1010500 · Setubal 1151200 · Funchal 2310300. Over 400 towns and beaches: find yours in the <a href="https://api.ipma.pt/public-data/forecast/locations.json">IPMA locations JSON</a> and copy its globalIdLocal'
+  help_text: 'Lisbon 1110600 · Porto 1131200 · Faro 1080500 · Coimbra 1060300 · Braga 1030300 · Aveiro 1010500 · Setubal 1151200 · Funchal 2310300. Over 400 towns and beaches: <a href="https://dfloureiro.github.io/TRMNL-plugins/ipma-weather/">search for yours and copy its ID</a>'
 - keyname: location_name
   field_type: string
   optional: true
@@ -43,7 +43,7 @@ custom_fields:
   name: About this plugin
   field_type: author_bio
   category: nature,environment
-  description: Daily weather for Portugal via <a href="https://api.ipma.pt/">IPMA open data</a>, by Diogo Loureiro. Set an IPMA Location ID, language, and optionally a display name. Covers most municipalities and many beaches. Questions or issues? Open a GitHub issue or email me.
+  description: Daily weather for Portugal via <a href="https://api.ipma.pt/">IPMA open data</a>, by Diogo Loureiro. <a href="https://dfloureiro.github.io/TRMNL-plugins/ipma-weather/">Find your IPMA Location ID</a>, then set it with your language and, optionally, a display name. Covers most municipalities and many beaches. Questions or issues? Open a GitHub issue or email me.
   github_url: https://github.com/dfloureiro/TRMNL-plugins/tree/main/plugins/ipma-weather
   learn_more_url: https://api.ipma.pt/
   email_address: dfl.accounts+trmnl@mailbox.org
